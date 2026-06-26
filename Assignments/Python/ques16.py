@@ -1,0 +1,5 @@
+# 16. Print all the elements of a list using a for loop.
+
+list = [1, 2, 3, 4, 5, 6, 7, 8, 9, 10]
+for element in list:
+    print(element)
